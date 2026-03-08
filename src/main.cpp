@@ -27,7 +27,7 @@ NTPClient timeClient(ntpUDP, NTP_SERVER);
 #define TIME_CLK D6
 #define TIME_DIO D5
 
-#define BRIGHTNESS 4
+#define BRIGHTNESS 1
 
 TM1637TinyDisplay timeDisplay(TIME_CLK, TIME_DIO);
 TM1637TinyDisplay tempDisplay(TEMP_CLK, TEMP_DIO);

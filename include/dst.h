@@ -18,7 +18,7 @@ inline bool isDST(int year, int month, int day, int wday) {
     if (month == 3) {
         // Get the weekday of March 1st
         int marchFirstWday = (wday - ((day - 1) % 7) + 7) % 7;
-        int secondSunday = 14 - marchFirstWday;  // Date of 2nd Sunday of March
+        int secondSunday = (7 - marchFirstWday) % 7 + 8;  // Date of 2nd Sunday of March
         return day >= secondSunday;
     }
 
